@@ -1,0 +1,6 @@
+{
+  "name": "GeoConnect",
+  "description": "Premium landing page dan hub media pembelajaran interaktif geometri transformasi untuk seleksi INOBEL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
